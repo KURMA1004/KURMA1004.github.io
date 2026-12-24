@@ -1,0 +1,16 @@
+a = 5
+b = 2
+print(a+b)
+print(a-b)
+print(a//b)
+print(a%b)
+print(a**b)
+print(a>b,a>=b)
+print(a<b,a<=b)
+print(a==b)
+print(True and False)
+print(True or False)
+print(not True, not False)
+print(a & b, a | b, a ^ b)
+print("a" in "cat")
+print(3 not in [1,2])
